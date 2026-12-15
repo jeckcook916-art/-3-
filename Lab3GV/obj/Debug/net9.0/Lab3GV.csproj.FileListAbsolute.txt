@@ -1,0 +1,14 @@
+C:\Users\vanio\source\repos\Lab3GV\Lab3GV\obj\Debug\net9.0\Lab3GV.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vanio\source\repos\Lab3GV\Lab3GV\obj\Debug\net9.0\Lab3GV.AssemblyInfoInputs.cache
+C:\Users\vanio\source\repos\Lab3GV\Lab3GV\obj\Debug\net9.0\Lab3GV.AssemblyInfo.cs
+C:\Users\vanio\source\repos\Lab3GV\Lab3GV\obj\Debug\net9.0\Lab3GV.csproj.CoreCompileInputs.cache
+C:\Users\vanio\source\repos\Lab3GV\Lab3GV\bin\Debug\net9.0\Lab3GV.exe
+C:\Users\vanio\source\repos\Lab3GV\Lab3GV\bin\Debug\net9.0\Lab3GV.deps.json
+C:\Users\vanio\source\repos\Lab3GV\Lab3GV\bin\Debug\net9.0\Lab3GV.runtimeconfig.json
+C:\Users\vanio\source\repos\Lab3GV\Lab3GV\bin\Debug\net9.0\Lab3GV.dll
+C:\Users\vanio\source\repos\Lab3GV\Lab3GV\bin\Debug\net9.0\Lab3GV.pdb
+C:\Users\vanio\source\repos\Lab3GV\Lab3GV\obj\Debug\net9.0\Lab3GV.dll
+C:\Users\vanio\source\repos\Lab3GV\Lab3GV\obj\Debug\net9.0\refint\Lab3GV.dll
+C:\Users\vanio\source\repos\Lab3GV\Lab3GV\obj\Debug\net9.0\Lab3GV.pdb
+C:\Users\vanio\source\repos\Lab3GV\Lab3GV\obj\Debug\net9.0\Lab3GV.genruntimeconfig.cache
+C:\Users\vanio\source\repos\Lab3GV\Lab3GV\obj\Debug\net9.0\ref\Lab3GV.dll
